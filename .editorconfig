@@ -1,0 +1,9 @@
+root = true
+
+[*.cs]
+# RCS0054 only reports when it knows the indent size, which it cannot infer from this flat program
+indent_style = space
+indent_size = 4
+
+# RCS0054: Fix formatting of a call chain
+dotnet_diagnostic.RCS0054.severity = warning
